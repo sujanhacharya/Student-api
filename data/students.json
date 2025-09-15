@@ -1,10 +1,10 @@
 [
   {
-    "id": "1757933252317",
-    "name": "John Doe",
-    "age": "18",
-    "course": "CSE",
-    "year": "25",
+    "id": "1757937995171",
+    "name": "Sujan",
+    "age": 20,
+    "course": "CS",
+    "year": "2nd",
     "status": "active"
   }
 ]

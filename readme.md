@@ -3,7 +3,7 @@
 A simple Node.js + Express API to manage student records.
 
 ## 🚀 Deployed API
-https://student-api-yourname.onrender.com
+https://student-api-sujan.onrender.com
 
 ---
 
